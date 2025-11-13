@@ -11,7 +11,7 @@ call .venv\Scripts\activate.bat || (echo [ERR] cannot activate venv & pause & ex
 REM --- запускаем из каталога src, чтобы импорты api/db/... работали ---
 pushd src
 
-REM запускаем как модуль main
+REM --- запускаем как модуль main ---
 python -m main
 set EXITCODE=%ERRORLEVEL%
 
