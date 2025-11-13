@@ -1,0 +1,23 @@
+api:
+  url: "https://b2b.itresume.ru/api/statistics"
+  timeout: 30
+  retry:
+    max_attempts: 3
+    backoff_seconds: 2
+
+logging:
+  directory: "logs"
+  retain_days: 3
+  level: "INFO"
+
+timezone: "UTC"
+
+database:
+  host: ""
+  port: ""
+  name: ""
+  user: ""
+
+fetch:
+  default_start: "2025-04-12 00:00:00.000000"
+  default_end: "2025-04-12 01:00:00.000000"
